@@ -4,8 +4,6 @@ export default function Page() {
       <p className="text-2xl">Cards</p>
       <br />
       <br />
-
-
     </div>
   );
 }
