@@ -279,3 +279,43 @@ body {
 .w-96p {
   width: 96%;
 }
+
+.border-blue-500 {
+  border-color: #2b7fff;
+}
+
+.border-double {
+  border-style: double;
+}
+
+.border-8 {
+  border-width: 8px;
+}
+
+.outline {
+  outline: 1px solid black;
+}
+
+.outline-offset {
+  outline-offset: 1px;
+}
+
+.bg-mountain {
+  background-image: url("/images/bertvthul-avenue-815297_640.jpg");
+}
+
+.bg-no-repeat {
+  background-repeat: no-repeat;
+}
+
+.bg-cover {
+  background-size: cover;
+}
+
+.bg-center {
+  background-position: center;
+}
+
+.bg-linear-to-b {
+  background-image: linear-gradient(to bottom, pink, beige);
+}
